@@ -9,3 +9,6 @@ data/raw/
 data/processed/
 *.xpt
 *.XPT
+
+# Report build files: only the PDF is submitted
+reports/*.html

@@ -43,6 +43,12 @@ EDUC_LABELS = {1: "Less than 9th grade", 2: "9-11th grade",
 MARITAL_LABELS = {1: "Married / with partner",
                   2: "Widowed / divorced / separated", 3: "Never married"}
 
+# --- Phase 2: thresholds that define our events -------------------
+HIGH_HDL = 60                  # mg/dL: the level doctors call "protective"
+LOW_HDL_MALE = 40              # mg/dL: "low" for men
+LOW_HDL_FEMALE = 50            # mg/dL: "low" for women (the bar is higher)
+HEAVY_WEEKLY_CODES = range(1, 6)   # ALQ142 runs backwards: 1 = every day ... 10 = 1-2/yr
+
 
 def load_raw():
     """Read the 3 raw NHANES files. Returns (demo, alq, hdl).
@@ -93,6 +99,22 @@ def add_variables(df):
                                 categories=list(EDUC_LABELS.values()), ordered=True)
     df["marital"] = pd.Categorical(df["DMDMARTZ"].map(MARITAL_LABELS),
                                    categories=list(MARITAL_LABELS.values()))
+    return df
+
+
+def add_events(df):
+    """Phase 2 events: yes/no columns built from the Phase 1 variables.
+
+    One rule per event, in one place. Notebook 03 and every later phase
+    import this, so the definition can never drift.
+    """
+    df = df.copy()
+    df["high_hdl"] = df["LBDHDD"] >= HIGH_HDL
+    df["low_hdl"] = np.where(df["sex"] == "Male",
+                             df["LBDHDD"] < LOW_HDL_MALE,
+                             df["LBDHDD"] < LOW_HDL_FEMALE)
+    df["heavy_weekly"] = df["ALQ142"].isin(HEAVY_WEEKLY_CODES)
+    df["regular_drinker"] = df["drink_group"] == "2+ per week"
     return df
 
 
