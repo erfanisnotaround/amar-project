@@ -1,0 +1,20 @@
+section,quantity,estimate,ci_low,ci_high,test_statistic,df,p,p_holm,effect_size,method
+Task 3 / A1,"Mean HDL, adults 20+ (mg/dL)",53.8078,52.7737,54.8419,,,,,,"weighted mean, Taylor SE"
+Task 3 / A1,% with low HDL,25.4729,22.3751,28.5707,,,,,,"weighted proportion, Taylor SE"
+"Task 4 / A2, Test 1","Mean HDL difference, 2+ per week − non-drinker (mg/dL)",7.0813,5.37753,8.78507,8.85886,15,2.39987e-07,,Cohen's d = 0.47,design-based t test
+A2,"% low HDL difference, 2+ per week − non-drinker (points)",-18.8375,-21.5101,-16.1649,-15.0233,15,1.89912e-10,,14.6% vs 33.4%,design-based t test
+A2,Mean HDL difference within men (mg/dL),7.22656,5.53715,8.91598,9.11739,15,1.66133e-07,,,design-based t test
+A2,Mean HDL difference within women (mg/dL),10.7444,7.97696,13.5119,8.27511,15,5.66424e-07,,,design-based t test
+"Task 8 / A3, Test 2",Equal mean HDL in all 4 drinking groups,,,,23.5229,"3, 13",1.57989e-05,,eta² = 0.036,design-based adjusted Wald F
+Task 8,"Equal mean HDL in all 4 groups (textbook, for comparison)",,,,79.5619,"3, 4772",3.21178e-50,,,"classical one-way ANOVA, unweighted"
+A3 follow-up,Pair: ≤1 per month − Non-drinker (mg/dL),1.18991,-0.141631,2.52144,,15,0.0761718,0.152344,,"design-based t test, Holm-adjusted"
+A3 follow-up,Pair: ≤1 per week − Non-drinker (mg/dL),1.72415,0.242839,3.20545,,15,0.0254479,0.0763438,,"design-based t test, Holm-adjusted"
+A3 follow-up,Pair: 2+ per week − Non-drinker (mg/dL),7.0813,5.37753,8.78507,,15,2.39987e-07,1.43992e-06,,"design-based t test, Holm-adjusted"
+A3 follow-up,Pair: ≤1 per week − ≤1 per month (mg/dL),0.53424,-0.642644,1.71112,,15,0.348607,0.348607,,"design-based t test, Holm-adjusted"
+A3 follow-up,Pair: 2+ per week − ≤1 per month (mg/dL),5.89139,4.02584,7.75695,,15,6.73807e-06,3.36903e-05,,"design-based t test, Holm-adjusted"
+A3 follow-up,Pair: 2+ per week − ≤1 per week (mg/dL),5.35715,3.29869,7.41561,,15,5.5903e-05,0.000223612,,"design-based t test, Holm-adjusted"
+Task 7,Difference in means (2+ per week − non-drinker) (mg/dL),7.0813,5.32947,8.54339,,,,,,bootstrap percentile
+Task 7,Difference in medians (2+ per week − non-drinker) (mg/dL),6,5,8,,,,,,bootstrap percentile
+Task 7,Difference in medians (2+ per week − non-drinker) (mg/dL),6,4.19232,7.80768,,,,,,normal shortcut: estimate ± t·bootstrap SE
+Task 7,95th percentile of HDL (mg/dL),80,78,82,,,,,,bootstrap percentile (from the data)
+Task 7,95th percentile of HDL (mg/dL),77.7495,75.8959,79.2317,,,,,,normal model: mean + 1.645 SD
