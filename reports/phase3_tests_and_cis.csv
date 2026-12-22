@@ -1,0 +1,35 @@
+section,quantity,estimate,se,ci_low,ci_high,interval,test_statistic,df,p,p_holm,effect_size,method,n
+Task 3 / A1,"Mean HDL, adults 20+ (mg/dL)",53.80783,0.485156955,52.7737424,54.8419176,95% t,,15,,,,"Weighted estimate, Taylor SE",4776
+Task 3 / A1,% with low HDL,25.4729042,1.45339597,22.375064,28.5707444,95% t,,15,,,,"Weighted estimate, Taylor SE",4776
+Task 3 / A1,% with HDL at least 60 mg/dL,31.1660116,1.18783748,28.6341959,33.6978272,95% t,,15,,,,"Weighted estimate, Taylor SE",4776
+Task 8 / A3,Mean HDL: Non-drinker (mg/dL),51.1446203,0.301249263,50.5025227,51.7867179,95% t,,15,,,,"Weighted estimate, Taylor SE",1157
+Task 8 / A3,Mean HDL: ≤1 per month (mg/dL),52.3345264,0.66751249,50.9117572,53.7572956,95% t,,15,,,,"Weighted estimate, Taylor SE",1437
+Task 8 / A3,Mean HDL: ≤1 per week (mg/dL),52.8687668,0.712844752,51.3493742,54.3881594,95% t,,15,,,,"Weighted estimate, Taylor SE",896
+Task 8 / A3,Mean HDL: 2+ per week (mg/dL),58.2259202,0.684466646,56.7670141,59.6848263,95% t,,15,,,,"Weighted estimate, Taylor SE",1286
+A2,% low HDL: Non-drinker,33.4288615,1.12766821,31.0252936,35.8324294,95% t,,15,,,,"Weighted estimate, Taylor SE",1157
+A2,% low HDL: ≤1 per month,30.0146072,2.06587311,25.6113029,34.4179115,95% t,,15,,,,"Weighted estimate, Taylor SE",1437
+A2,% low HDL: ≤1 per week,25.0183567,2.91328137,18.8088444,31.2278689,95% t,,15,,,,"Weighted estimate, Taylor SE",896
+A2,% low HDL: 2+ per week,14.5913338,1.20533316,12.022227,17.1604406,95% t,,15,,,,"Weighted estimate, Taylor SE",1286
+"Task 4 / A2, Test 1","Mean HDL difference, 2+ per week minus non-drinker (mg/dL)",7.08129991,0.799346442,5.3775333,8.78506652,95% t,8.85886212,15,2.39986876e-07,,Standardized gap = 0.468 (RMS SD),Survey t contrast,2443
+A2,"Low HDL difference, 2+ per week minus non-drinker (percentage points)",-18.8375277,1.25388383,-21.5101178,-16.1649376,95% t,-15.0233436,15,1.89912002e-10,,14.6% vs 33.4%,Survey t contrast,2443
+A2,Mean HDL difference within men (mg/dL),7.2265646,0.792613623,5.53714866,8.91598055,95% t,9.11738632,15,1.66133442e-07,,,Survey t contrast,1248
+A2,Mean HDL difference within women (mg/dL),10.7444403,1.29840438,7.97695688,13.5119237,95% t,8.27511094,15,5.66423913e-07,,,Survey t contrast,1195
+"Task 8 / A3, Test 2",Equal mean HDL in all 4 drinking groups,,,,,,23.5229499,"3, 13",1.57988606e-05,,Weighted eta² = 0.0364,Design-based adjusted Wald F,4776
+A3 follow-up,Pair: ≤1 per month − Non-drinker (mg/dL),1.18990611,0.624709694,-0.141631079,2.52144331,95% pointwise t; Holm applies to p only,1.90473451,15,0.0761717573,0.152343515,,Survey t contrast,
+A3 follow-up,Pair: ≤1 per week − Non-drinker (mg/dL),1.72414652,0.69497651,0.242839152,3.20545389,95% pointwise t; Holm applies to p only,2.48087021,15,0.0254479324,0.0763437971,,Survey t contrast,
+A3 follow-up,Pair: 2+ per week − Non-drinker (mg/dL),7.08129991,0.799346442,5.3775333,8.78506652,95% pointwise t; Holm applies to p only,8.85886212,15,2.39986876e-07,1.43992126e-06,,Survey t contrast,
+A3 follow-up,Pair: ≤1 per week − ≤1 per month (mg/dL),0.534240406,0.552152188,-0.642644125,1.71112494,95% pointwise t; Holm applies to p only,0.967560062,15,0.348606793,0.348606793,,Survey t contrast,
+A3 follow-up,Pair: 2+ per week − ≤1 per month (mg/dL),5.8913938,0.875251205,4.02584002,7.75694758,95% pointwise t; Holm applies to p only,6.73108905,15,6.73806957e-06,3.36903478e-05,,Survey t contrast,
+A3 follow-up,Pair: 2+ per week − ≤1 per week (mg/dL),5.35715339,0.965755899,3.29869342,7.41561337,95% pointwise t; Holm applies to p only,5.54710916,15,5.59030219e-05,0.000223612088,,Survey t contrast,
+"Task 3, reference",Mean HDL (mg/dL),54.6476131,0.215183305,54.2257546,55.0694715,95% t,,4775,,,,Unweighted simple random sample reference,4776
+"Task 4, reference","Mean HDL difference, 2+ per week minus non-drinker (mg/dL)",8.1677261,0.616133589,6.95951063,9.37594157,95% Welch t,13.2564208,2374.6525,9.52004579e-39,,,Unweighted Welch t,2443
+"Task 8, reference",Equal mean HDL in all 4 groups,,,,,,79.5618908,"3, 4772.00",3.21177811e-50,,,Unweighted Classical ANOVA,4776
+"Task 8, reference",Equal spread across groups,,,,,,26.7078285,"3, 4772.00",3.99437023e-17,,,Unweighted Levene (median),4776
+"Task 8, reference",Equal mean HDL in all 4 groups,,,,,,65.0971164,"3, 2521.04",1.54444262e-40,,,Unweighted Welch ANOVA,4776
+"Task 8, reference",Weekly minus non-drinker (mg/dL),2.27640855,,0.616152291,3.9366648,95% simultaneous Tukey,,4772,0.00242479856,,,Unweighted Tukey HSD (p adjusted by Tukey),4776
+Task 7,Difference in means (2+ per week − non-drinker) (mg/dL),7.08129991,,5.32947413,8.54339185,95% bootstrap percentile,,,,,,bootstrap percentile,
+Task 7,Difference in medians (2+ per week − non-drinker) (mg/dL),6,,5,8,95% bootstrap percentile,,,,,,bootstrap percentile,
+Task 7,Difference in medians (2+ per week − non-drinker) (mg/dL),6,,4.19232138,7.80767862,95% symmetric t,,15,,,,symmetric t(15) interval using bootstrap SE,
+Task 7,95th percentile of HDL (mg/dL),80,,78,82,95% bootstrap percentile,,,,,,bootstrap percentile (from the data),
+Task 7,95th percentile of HDL (mg/dL),77.7495418,,75.895945,79.23171,95% bootstrap percentile,,,,,,normal model: percentile interval for mean + 1.645 SD,
+Sensitivity,Equal group means excluding frequency conflicts,,,,,,23.5415189,"3, 13",1.57313941e-05,,,Design-based adjusted Wald F,4773

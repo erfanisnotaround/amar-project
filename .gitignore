@@ -1,14 +1,9 @@
-# Python
 .venv/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-
-# Raw data must not go on GitHub (project rule)
 data/raw/
 data/processed/
 *.xpt
 *.XPT
-
-# Report build files: only the PDF is submitted
 reports/*.html
